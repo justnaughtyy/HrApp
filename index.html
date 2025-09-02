@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ระบบสมัครงาน - Job Application System</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-blue': '#1e40af',
+                        'primary-yellow': '#fbbf24',
+                        'light-blue': '#dbeafe',
+                        'light-yellow': '#fef3c7'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Sarabun', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-light-blue to-light-yellow min-h-screen">
+    <div class="container mx-auto px-4 py-8">
+        <!-- Header -->
+        <div class="text-center mb-8">
+            <h1 class="text-4xl font-bold text-primary-blue mb-2">ระบบสมัครงาน</h1>
+            <p class="text-lg text-gray-600">Job Application System</p>
+        </div>
+
+        <!-- Form Container -->
+        <div class="max-w-4xl mx-auto bg-white rounded-2xl shadow-xl overflow-hidden">
+            <form id="jobApplicationForm" action="https://script.google.com/macros/s/AKfycby09vFeZEWZR6KpjkTMRL01uB6FF8xdD5lpvLLkzMwJ02vJm_rpghEpPN51VCaHt9Yu/exec" method="POST" enctype="multipart/form-data">
+                
+                <!-- Personal Information Section -->
+                <div class="bg-primary-blue text-white p-6">
+                    <h2 class="text-2xl font-semibold flex items-center">
+                        <span class="bg-primary-yellow text-primary-blue rounded-full w-8 h-8 flex items-center justify-center mr-3 text-lg font-bold">1</span>
+                        ข้อมูลส่วนตัว
+                    </h2>
+                </div>
+                
+                <div class="p-6 space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">ชื่อ-นามสกุล *</label>
+                            <input type="text" name="fullName" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-blue focus:border-transparent">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">ชื่อเล่น *</label>
+                            <input type="text" name="nickname" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-blue focus:border-transparent">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">วันเกิด *</label>
+                            <input type="date" name="birthDate" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-blue focus:border-transparent">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">อายุ *</label>
+                            <input type="number" name="age" required min="15" max="100" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-blue focus:border-transparent">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">เพศ *</label>
+                            <select name="gender" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-blue focus:border-transparent">
+                                <option value="">เลือกเพศ</option>
+                                <option value="ชาย">ชาย</option>
+                                <option value="หญิง">หญิง</option>
+                                <option value="ไม่ระบุ">ไม่ระบุ</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">สัญชาติ *</label>
+                            <input type="text" name="nationality" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-blue focus:border-transparent">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">เลขบัตรประชาชน/เลขหนังสือเดินทาง</label>
+                            <input type="text" name="idNumber" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-blue focus:border-transparent">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">ที่อยู่ปัจจุบัน *</label>
+                        <textarea name="address" required rows="3" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-blue focus:border-transparent"></textarea>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">เบอร์โทรศัพท์ *</label>
+                            <input type="tel" name="phone" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-blue focus:border-transparent">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">อีเมล *</label>
+                            <input type="email" name="email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-blue focus:border-transparent">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Job Position Section -->
+                <div class="bg-primary-yellow text-primary-blue p-6">
+                    <h2 class="text-2xl font-semibold flex items-center">
+                        <span class="bg-primary-blue text-white rounded-full w-8 h-8 flex items-center justify-center mr-3 text-lg font-bold">2</span>
+                        ตำแหน่งงานที่สมัคร
+                    </h2>
+                </div>
+
+                <div class="p-6 space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">ตำแหน่งที่สนใจ *</label>
+                            <input type="text" name="position" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-blue focus:border-transparent">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">แผนก/สายงาน *</label>
+                            <input type="text" name="department" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-blue focus:border-transparent">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">เงินเดือนที่คาดหวัง (บาท) *</label>
+                            <input type="number" name="expectedSalary" required min="0" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-blue focus:border-transparent">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">วันที่สามารถเริ่มงานได้ *</label>
+                            <input type="date" name="startDate" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-blue focus:border-transparent">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Additional Information Section -->
+                <div class="bg-primary-blue text-white p-6">
+                    <h2 class="text-2xl font-semibold flex items-center">
+                        <span class="bg-primary-yellow text-primary-blue rounded-full w-8 h-8 flex items-center justify-center mr-3 text-lg font-bold">3</span>
+                        ข้อมูลเพิ่มเติม
+                    </h2>
+                </div>
+
+                <div class="p-6 space-y-6">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">รูปถ่าย</label>
+                        <div class="border-2 border-dashed border-gray-300 rounded-lg p-6 text-center hover:border-primary-blue transition-colors">
+                            <input type="file" name="photo" accept="image/*" class="hidden" id="photoInput">
+                            <label for="photoInput" class="cursor-pointer">
+                                <div class="text-gray-500">
+                                    <svg class="mx-auto h-12 w-12 mb-4" stroke="currentColor" fill="none" viewBox="0 0 48 48">
+                                        <path d="M28 8H12a4 4 0 00-4 4v20m32-12v8m0 0v8a4 4 0 01-4 4H12a4 4 0 01-4-4v-4m32-4l-3.172-3.172a4 4 0 00-5.656 0L28 28M8 32l9.172-9.172a4 4 0 015.656 0L28 28m0 0l4 4m4-24h8m-4-4v8m-12 4h.02" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                    <p class="text-sm">คลิกเพื่ออัพโหลดรูปถ่าย</p>
+                                    <p class="text-xs text-gray-400">PNG, JPG, GIF up to 10MB</p>
+                                </div>
+                            </label>
+                        </div>
+                        <div id="photoPreview" class="mt-4 hidden">
+                            <img id="photoImg" class="w-32 h-32 object-cover rounded-lg border-2 border-primary-blue">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">เอกสารแนบ (เรซูเม่, Transcript, Portfolio)</label>
+                        <div class="border-2 border-dashed border-gray-300 rounded-lg p-6 text-center hover:border-primary-blue transition-colors">
+                            <input type="file" name="documents" accept=".pdf" multiple class="hidden" id="documentsInput">
+                            <label for="documentsInput" class="cursor-pointer">
+                                <div class="text-gray-500">
+                                    <svg class="mx-auto h-12 w-12 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                                    </svg>
+                                    <p class="text-sm">คลิกเพื่ออัพโหลดเอกสาร PDF</p>
+                                    <p class="text-xs text-gray-400">PDF files only, up to 10MB each</p>
+                                </div>
+                            </label>
+                        </div>
+                        <div id="documentsPreview" class="mt-4 space-y-2"></div>
+                    </div>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="bg-gray-50 px-6 py-4">
+                    <div class="flex justify-center">
+                        <button type="submit" id="submitBtn" class="bg-primary-blue hover:bg-blue-700 text-white font-semibold py-3 px-8 rounded-lg transition-colors duration-200 flex items-center">
+                            <span id="submitText">ส่งใบสมัคร</span>
+                            <svg id="loadingIcon" class="animate-spin -mr-1 ml-3 h-5 w-5 text-white hidden" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                                <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                                <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </div>
+
+        <!-- Success Message -->
+        <div id="successMessage" class="hidden fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50">
+            <div class="bg-white rounded-lg p-8 max-w-md mx-4 text-center">
+                <div class="text-green-500 mb-4">
+                    <svg class="w-16 h-16 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                    </svg>
+                </div>
+                <h3 class="text-xl font-semibold text-gray-900 mb-2">ส่งใบสมัครสำเร็จ!</h3>
+                <p class="text-gray-600 mb-4">ขอบคุณสำหรับการสมัครงาน เราจะติดต่อกลับในเร็วๆ นี้</p>
+                <button onclick="closeSuccessMessage()" class="bg-primary-blue hover:bg-blue-700 text-white font-semibold py-2 px-6 rounded-lg">
+                    ปิด
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+    // แปลงไฟล์เป็น base64
+    function toBase64(file) {
+        return new Promise((resolve, reject) => {
+            const reader = new FileReader();
+            reader.readAsDataURL(file);
+            reader.onload = () => resolve(reader.result.split(',')[1]); // ตัด prefix "data:xxx;base64,"
+            reader.onerror = error => reject(error);
+        });
+    }
+
+    document.getElementById('jobApplicationForm').addEventListener('submit', async function(e) {
+        e.preventDefault();
+        
+        const submitBtn = document.getElementById('submitBtn');
+        const submitText = document.getElementById('submitText');
+        const loadingIcon = document.getElementById('loadingIcon');
+        
+        // Show loading state
+        submitBtn.disabled = true;
+        submitText.textContent = 'กำลังส่ง...';
+        loadingIcon.classList.remove('hidden');
+        
+        try {
+            const form = e.target;
+            const formDataObj = {};
+            new FormData(form).forEach((value, key) => formDataObj[key] = value);
+
+            // Photo -> base64
+            const photoFile = document.getElementById('photoInput').files[0];
+            if (photoFile) {
+                formDataObj.photo = await toBase64(photoFile);
+            }
+
+            // Documents -> array of base64
+            const docs = document.getElementById('documentsInput').files;
+            if (docs.length > 0) {
+                formDataObj.documents = [];
+                for (let i = 0; i < docs.length; i++) {
+                    const base64Data = await toBase64(docs[i]);
+                    formDataObj.documents.push({
+                        data: base64Data,
+                        type: docs[i].type || 'application/pdf',
+                        name: docs[i].name
+                    });
+                }
+            }
+
+            // ส่งไป Apps Script
+            const response = await fetch(form.action, {
+                method: 'POST',
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify(formDataObj)
+            });
+
+            const data = await response.json();
+
+            if (data.result === 'success') {
+                document.getElementById('successMessage').classList.remove('hidden');
+                form.reset();
+                document.getElementById('photoPreview').classList.add('hidden');
+                document.getElementById('documentsPreview').innerHTML = '';
+            } else {
+                alert('เกิดข้อผิดพลาด: ' + (data.error || 'ไม่สามารถส่งข้อมูลได้'));
+            }
+
+        } catch (error) {
+            console.error('Error:', error);
+            alert('เกิดข้อผิดพลาดในการส่งข้อมูล กรุณาลองใหม่อีกครั้ง');
+        } finally {
+            // Reset button state
+            submitBtn.disabled = false;
+            submitText.textContent = 'ส่งใบสมัคร';
+            loadingIcon.classList.add('hidden');
+        }
+    });
+</script>
+
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'978e95d0850d7995',t:'MTc1NjgzMjY1My4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
